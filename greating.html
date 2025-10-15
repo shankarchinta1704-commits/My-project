@@ -1,0 +1,43 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Diwali Greetings</title>
+  <link rel="stylesheet" href="greating.css">
+</head>
+<body>
+   <img src="https://static.vecteezy.com/system/resources/previews/024/057/465/non_2x/happy-diwali-or-deepavali-traditional-indian-festival-with-clay-diya-oil-lamp-indian-hindu-festival-of-light-symbol-with-candle-and-light-clay-diya-lamp-lit-during-diwali-celebration-by-ai-generated-free-photo.jpg" alt="Diwali Lamp" class="top-left-image">
+  
+  <div class="login-page" id="loginPage">
+    <h1>Enter Your Name</h1>
+    <input type="text" id="usernameInput" placeholder="Your name here" />
+    <button onclick="showGreeting()">Enter</button>
+  </div>
+
+ 
+  <div class="wishes-page" id="wishesPage" style="display: none;">
+     <video autoplay muted loop class="background-video">
+      <source src="https://www.bing.com/videos/riverview/relatedvideo?q=dwali+animation+viedo&mid=69B274EDCA72518CBB7269B274EDCA72518CBB72&mmscn=stvo&FORM=VCGVRP" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <h1>🪔 Happy Diwali! 🪔</h1>
+    <p>Wishing you light, joy, and prosperity,<br><span class="name" id="usernameDisplay">Friend</span>!</p>
+    <img src="https://static.vecteezy.com/system/resources/previews/024/057/465/non_2x/happy-diwali-or-deepavali-traditional-indian-festival-with-clay-diya-oil-lamp-indian-hindu-festival-of-light-symbol-with-candle-and-light-clay-diya-lamp-lit-during-diwali-celebration-by-ai-generated-free-photo.jpg" alt="Diwali Lamp" class="top-left-image">
+  </div>
+
+  <script>
+    function showGreeting() {
+      const name = document.getElementById('usernameInput').value.trim();
+      if (name) {
+        document.getElementById('usernameDisplay').textContent = name;
+        document.getElementById('loginPage').style.display = 'none';
+        document.getElementById('wishesPage').style.display = 'flex';
+      } else {
+        alert('Please enter your name');
+      }
+    }
+  </script>
+
+</body>
+</html>
