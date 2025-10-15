@@ -1,0 +1,108 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f2ed;
+  text-align: center;
+}
+
+
+/* .login-page,
+.wishes-page {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+} 
+
+
+.login-page[style*="display: flex"],
+.wishes-page[style*="display: flex"] {
+  display: flex;
+} */
+
+
+.login-page h1 {
+  color: #ff6f00;
+  margin-bottom: 20px;
+}
+
+.login-page input {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 2px solid #ff6f00;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  width: 350px;
+}
+
+.login-page button {
+  padding: 10px 20px;
+  background-color: #ff6f00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.login-page button:hover {
+  background-color: #e65100;
+}
+
+
+.wishes-page {
+  background: linear-gradient(to bottom, #fff3e0, #ffe0b2);
+  color: #bf360c;
+}
+
+.wishes-page h1 {
+  font-size: 3rem;
+  color: #d84315;
+  margin-bottom: 10px;
+}
+
+.wishes-page p {
+  font-size: 1.5rem;
+  color: #4e342e;
+}
+
+.wishes-page .name {
+  font-weight: bold;
+  color: #ff6f00;
+} 
+
+
+.top-left-image {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: 200px; 
+    height: auto;
+    z-index: 1000;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 360px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; 
+  opacity: 0.6; 
+}
